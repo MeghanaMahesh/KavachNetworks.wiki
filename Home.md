@@ -1,1 +1,1 @@
-Welcome to the meghana wiki!
+Welcome to the wiki!
