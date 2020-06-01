@@ -26,4 +26,6 @@ For software developers, the product interface holds utmost importance. Keeping 
 
 To add creative content in Pencil Project, the Tools menu enables the access to Stencil Generator and Clipart browser to search for and select relevant material for the project. The final plan can then be exported as a document in various formats, including HTML webpages, PNG Images, Printer-friendly PDF formats and more.
 
+Online shopping system wireframe basically consists of sign in, wishlist, search options where a customer can access it. The customer can go through all the offers available through an image slider present on the website. Customers can also select the different categories of products available in the website. There is also a product description given for each product so that a customer can get more information about the product and if they like the product they can either select it and put them in wishlist and continue shopping or they can add the product to the cart and checkout for payment.
+
 In conclusion, this utility is sure to benefit designers and developers for converting their ideas to reality. 
